@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:44:11.838689+00:00",
+  "generated_at": "2026-12-04T15:08:17.103986+00:00",
   "source": "https://aerobiologia.cat/pia/es/",
   "license": "CC BY-NC-SA 4.0 — https://aerobiologia.cat/pia/es/terms",
   "attribution_note": "Datos de niveles de polen y esporas: Punt d'Informació Aerobiològica (XAC-UAB).",
@@ -18,18 +18,18 @@
   },
   "stations": {
     "barcelona": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/barcelona",
       "taxa": [
         {
           "name": "📷📄Parietaria (Urticaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷📄Olivo (Olea)",
@@ -38,7 +38,7 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
@@ -53,13 +53,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "A"
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -79,22 +79,22 @@
         {
           "name": "📷📄Plátano (Platanus)",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 4,
+          "level": 2,
           "trend": "="
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 4,
+          "level": 2,
           "trend": "="
         }
       ]
     },
     "bellaterra": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/bellaterra",
       "taxa": [
         {
@@ -115,7 +115,7 @@
         {
           "name": "📷📄Artemisia (Artemisia)",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -129,13 +129,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -159,23 +159,23 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 3,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 4,
+          "level": 2,
           "trend": "="
         }
       ]
     },
     "girona": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/girona",
       "taxa": [
         {
           "name": "📷📄Parietaria (Urticaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
@@ -190,7 +190,7 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
@@ -205,13 +205,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -235,29 +235,29 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 3,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 4,
+          "level": 1,
           "trend": "="
         }
       ]
     },
     "lleida": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/lleida",
       "taxa": [
         {
           "name": "📷📄Parietaria (Urticaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷📄Olivo (Olea)",
@@ -266,8 +266,8 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 2,
-          "trend": "A"
+          "level": 1,
+          "trend": "="
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -281,13 +281,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 2,
-          "trend": "A"
+          "level": 1,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -322,18 +322,18 @@
       ]
     },
     "manresa": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/manresa",
       "taxa": [
         {
           "name": "📷📄Parietaria (Urticaceae)",
-          "level": 3,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷📄Olivo (Olea)",
@@ -343,7 +343,7 @@
         {
           "name": "📷📄Artemisia (Artemisia)",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -357,13 +357,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -387,23 +387,23 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 4,
+          "level": 2,
           "trend": "="
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 4,
+          "level": 2,
           "trend": "="
         }
       ]
     },
     "roquetes": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/roquetes",
       "taxa": [
         {
           "name": "📷📄Parietaria (Urticaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
@@ -433,7 +433,7 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "A"
         },
         {
@@ -468,13 +468,13 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 3,
+          "level": 1,
           "trend": "="
         }
       ]
     },
     "tarragona": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/tarragona",
       "taxa": [
         {
@@ -484,8 +484,8 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷📄Olivo (Olea)",
@@ -509,7 +509,7 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
+          "level": 1,
           "trend": "A"
         },
         {
@@ -539,18 +539,18 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 3,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 3,
+          "level": 2,
           "trend": "="
         }
       ]
     },
     "vielha": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/vielha",
       "taxa": [
         {
@@ -615,7 +615,7 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
@@ -626,7 +626,7 @@
       ]
     },
     "son": {
-      "week": "30 de Noviembre a 06 de Diciembre de 2026",
+      "week": null,
       "url": "https://aerobiologia.cat/pia/es/forecast/son",
       "taxa": [
         {
@@ -691,7 +691,7 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
