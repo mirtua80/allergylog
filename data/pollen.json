@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:18:05.761158+00:00",
+  "generated_at": "2026-12-11T23:46:12.434508+00:00",
   "source": "https://aerobiologia.cat/pia/es/",
   "license": "CC BY-NC-SA 4.0 — https://aerobiologia.cat/pia/es/terms",
   "attribution_note": "Datos de niveles de polen y esporas: Punt d'Informació Aerobiològica (XAC-UAB).",
@@ -43,7 +43,7 @@
         },
         {
           "name": "📷Casuarina (Casuarina)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
@@ -53,13 +53,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 1,
-          "trend": "A"
+          "level": 2,
+          "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -83,7 +83,7 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
@@ -114,8 +114,8 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -134,8 +134,8 @@
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -205,13 +205,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 1,
+          "level": 2,
           "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -240,7 +240,7 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 1,
+          "level": 3,
           "trend": "="
         }
       ]
@@ -267,7 +267,7 @@
         {
           "name": "📷📄Artemisia (Artemisia)",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -287,7 +287,7 @@
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -327,7 +327,7 @@
       "taxa": [
         {
           "name": "📷📄Parietaria (Urticaceae)",
-          "level": 1,
+          "level": 2,
           "trend": "="
         },
         {
@@ -342,8 +342,8 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -362,8 +362,8 @@
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -372,8 +372,8 @@
         },
         {
           "name": "📷Mercurial (Mercurialis)",
-          "level": 0,
-          "trend": "A"
+          "level": 1,
+          "trend": "="
         },
         {
           "name": "📷Palmeras (Palmae (Arecaceae))",
@@ -387,12 +387,12 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 2,
+          "level": 1,
           "trend": "="
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 2,
+          "level": 3,
           "trend": "="
         }
       ]
@@ -419,7 +419,7 @@
         {
           "name": "📷📄Artemisia (Artemisia)",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📷Casuarina (Casuarina)",
@@ -439,7 +439,7 @@
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -448,13 +448,13 @@
         },
         {
           "name": "📷Mercurial (Mercurialis)",
-          "level": 0,
-          "trend": "A"
+          "level": 1,
+          "trend": "="
         },
         {
           "name": "📷Palmeras (Palmae (Arecaceae))",
-          "level": 0,
-          "trend": "="
+          "level": 1,
+          "trend": "D"
         },
         {
           "name": "📷📄Plátano (Platanus)",
@@ -495,11 +495,11 @@
         {
           "name": "📷📄Artemisia (Artemisia)",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📷Casuarina (Casuarina)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
@@ -515,7 +515,7 @@
         {
           "name": "Compuestas (Compositae (Asteraceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
