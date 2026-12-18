@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:18:00.588550+00:00",
+  "generated_at": "2026-12-18T13:05:37.110517+00:00",
   "source": "https://aerobiologia.cat/pia/es/",
   "license": "CC BY-NC-SA 4.0 — https://aerobiologia.cat/pia/es/terms",
   "attribution_note": "Datos de niveles de polen y esporas: Punt d'Informació Aerobiològica (XAC-UAB).",
@@ -28,7 +28,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -42,7 +42,7 @@
           "trend": "="
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -74,7 +74,7 @@
         {
           "name": "📷Palmeras (Palmae (Arecaceae))",
           "level": 1,
-          "trend": "D"
+          "trend": "="
         },
         {
           "name": "📷📄Plátano (Platanus)",
@@ -83,7 +83,7 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 1,
+          "level": 2,
           "trend": "="
         },
         {
@@ -104,7 +104,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -118,7 +118,7 @@
           "trend": "="
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -180,7 +180,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -194,7 +194,7 @@
           "trend": "="
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -240,7 +240,7 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 3,
+          "level": 2,
           "trend": "="
         }
       ]
@@ -256,7 +256,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -270,7 +270,7 @@
           "trend": "D"
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -281,7 +281,7 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 1,
+          "level": 2,
           "trend": "="
         },
         {
@@ -332,7 +332,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -346,7 +346,7 @@
           "trend": "="
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -358,7 +358,7 @@
         {
           "name": "📷📄Cipreses (Cupressaceae)",
           "level": 1,
-          "trend": "="
+          "trend": "A"
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
@@ -367,12 +367,12 @@
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
           "name": "📷Mercurial (Mercurialis)",
-          "level": 1,
+          "level": 0,
           "trend": "="
         },
         {
@@ -392,7 +392,7 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 3,
+          "level": 2,
           "trend": "="
         }
       ]
@@ -408,7 +408,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -422,7 +422,7 @@
           "trend": "D"
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -453,8 +453,8 @@
         },
         {
           "name": "📷Palmeras (Palmae (Arecaceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷📄Plátano (Platanus)",
@@ -484,7 +484,7 @@
         },
         {
           "name": "📷📄Gramíneas (Gramineae (Poaceae))",
-          "level": 0,
+          "level": 1,
           "trend": "="
         },
         {
@@ -498,7 +498,7 @@
           "trend": "D"
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
           "trend": "="
         },
@@ -509,8 +509,8 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 1,
-          "trend": "A"
+          "level": 2,
+          "trend": "="
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
@@ -530,7 +530,7 @@
         {
           "name": "📷Palmeras (Palmae (Arecaceae))",
           "level": 1,
-          "trend": "D"
+          "trend": "="
         },
         {
           "name": "📷📄Plátano (Platanus)",
@@ -574,9 +574,9 @@
           "trend": "="
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
-          "trend": "="
+          "trend": "A"
         },
         {
           "name": "📷📄Céñigos (Amaranthaceae)",
@@ -650,9 +650,9 @@
           "trend": "="
         },
         {
-          "name": "📷Casuarina (Casuarina)",
+          "name": "📷Avellano (Corylus)",
           "level": 0,
-          "trend": "="
+          "trend": "A"
         },
         {
           "name": "📷📄Céñigos (Amaranthaceae)",
