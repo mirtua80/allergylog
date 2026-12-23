@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:06:25.714244+00:00",
+  "generated_at": "2026-12-23T23:18:21.022649+00:00",
   "source": "https://aerobiologia.cat/pia/es/",
   "license": "CC BY-NC-SA 4.0 — https://aerobiologia.cat/pia/es/terms",
   "attribution_note": "Datos de niveles de polen y esporas: Punt d'Informació Aerobiològica (XAC-UAB).",
@@ -44,7 +44,7 @@
         {
           "name": "📷Avellano (Corylus)",
           "level": 0,
-          "trend": "="
+          "trend": "A"
         },
         {
           "name": "📷📄Céñigos (Amaranthaceae)",
@@ -64,6 +64,11 @@
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
           "level": 1,
+          "trend": "="
+        },
+        {
+          "name": "📷Fresno (Fraxinus)",
+          "level": 0,
           "trend": "="
         },
         {
@@ -120,7 +125,7 @@
         {
           "name": "📷Avellano (Corylus)",
           "level": 0,
-          "trend": "="
+          "trend": "A"
         },
         {
           "name": "📷📄Céñigos (Amaranthaceae)",
@@ -130,7 +135,7 @@
         {
           "name": "📷📄Cipreses (Cupressaceae)",
           "level": 1,
-          "trend": "="
+          "trend": "A"
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
@@ -140,6 +145,11 @@
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
           "level": 1,
+          "trend": "="
+        },
+        {
+          "name": "📷Fresno (Fraxinus)",
+          "level": 0,
           "trend": "="
         },
         {
@@ -205,8 +215,8 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
-          "trend": "="
+          "level": 1,
+          "trend": "A"
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
@@ -215,6 +225,11 @@
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
+          "level": 1,
+          "trend": "="
+        },
+        {
+          "name": "📷Fresno (Fraxinus)",
           "level": 1,
           "trend": "="
         },
@@ -295,6 +310,11 @@
           "trend": "="
         },
         {
+          "name": "📷Fresno (Fraxinus)",
+          "level": 0,
+          "trend": "="
+        },
+        {
           "name": "📷Mercurial (Mercurialis)",
           "level": 0,
           "trend": "="
@@ -311,7 +331,7 @@
         },
         {
           "name": "📄Alternaria (Alternaria)",
-          "level": 4,
+          "level": 3,
           "trend": "="
         },
         {
@@ -371,6 +391,11 @@
           "trend": "="
         },
         {
+          "name": "📷Fresno (Fraxinus)",
+          "level": 0,
+          "trend": "="
+        },
+        {
           "name": "📷Mercurial (Mercurialis)",
           "level": 0,
           "trend": "="
@@ -392,7 +417,7 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 2,
+          "level": 3,
           "trend": "="
         }
       ]
@@ -418,8 +443,8 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷Avellano (Corylus)",
@@ -438,12 +463,17 @@
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
           "level": 1,
+          "trend": "="
+        },
+        {
+          "name": "📷Fresno (Fraxinus)",
+          "level": 0,
           "trend": "="
         },
         {
@@ -468,7 +498,7 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 1,
+          "level": 2,
           "trend": "="
         }
       ]
@@ -494,8 +524,8 @@
         },
         {
           "name": "📷📄Artemisia (Artemisia)",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "📷Avellano (Corylus)",
@@ -509,13 +539,13 @@
         },
         {
           "name": "📷📄Cipreses (Cupressaceae)",
-          "level": 2,
-          "trend": "="
+          "level": 1,
+          "trend": "A"
         },
         {
           "name": "Compuestas (Compositae (Asteraceae))",
-          "level": 1,
-          "trend": "D"
+          "level": 0,
+          "trend": "="
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
@@ -523,14 +553,19 @@
           "trend": "="
         },
         {
+          "name": "📷Fresno (Fraxinus)",
+          "level": 1,
+          "trend": "="
+        },
+        {
           "name": "📷Mercurial (Mercurialis)",
-          "level": 2,
+          "level": 3,
           "trend": "="
         },
         {
           "name": "📷Palmeras (Palmae (Arecaceae))",
           "level": 1,
-          "trend": "="
+          "trend": "D"
         },
         {
           "name": "📷📄Plátano (Platanus)",
@@ -544,7 +579,7 @@
         },
         {
           "name": "📄Cladosporium (Cladosporium)",
-          "level": 2,
+          "level": 3,
           "trend": "="
         }
       ]
@@ -595,6 +630,11 @@
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
+          "level": 0,
+          "trend": "="
+        },
+        {
+          "name": "📷Fresno (Fraxinus)",
           "level": 0,
           "trend": "="
         },
@@ -671,6 +711,11 @@
         },
         {
           "name": "Crucíferas (Brasicáceas) (Cruciferae (Brassicaceae))",
+          "level": 0,
+          "trend": "="
+        },
+        {
+          "name": "📷Fresno (Fraxinus)",
           "level": 0,
           "trend": "="
         },
